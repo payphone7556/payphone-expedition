@@ -10,23 +10,13 @@
     "imageUrl": "/payphone-expedition/payphone/hero-mountain.jpeg"
   },
   {
-    "id": "w2",
-    "kind": "photo",
-    "title": "垂直冰壁",
-    "category": "攀冰",
-    "location": "双桥沟 · 四川",
-    "date": "2025.01",
-    "description": "零下十八度，蓝冰上的呼吸",
-    "imageUrl": "/payphone-expedition/payphone/ice-climb.jpeg"
-  },
-  {
     "id": "w3",
     "kind": "photo",
-    "title": "夜行者",
-    "category": "越野跑",
+    "title": "巴朗山之河",
+    "category": "风光",
     "location": "四姑娘山 · 四川",
-    "date": "2024.08",
-    "description": "星光下的最后一段爬升",
+    "date": "2025.6",
+    "description": "",
     "imageUrl": "/payphone-expedition/payphone/night-ridge.jpeg"
   },
   {
