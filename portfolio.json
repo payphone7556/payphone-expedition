@@ -30,23 +30,13 @@
     "imageUrl": "/payphone-expedition/payphone/milky-way.jpeg"
   },
   {
-    "id": "w5",
-    "kind": "photo",
-    "title": "风的路径",
-    "category": "徒步",
-    "location": "洛克线 · 四川",
-    "date": "2023.10",
-    "description": "穿过稻城的秋季山谷",
-    "imageUrl": "/payphone-expedition/payphone/mountain-panorama.jpeg"
-  },
-  {
     "id": "w6",
     "kind": "photo",
-    "title": "花岗岩之上",
+    "title": "近水楼台",
     "category": "攀岩",
-    "location": "阳朔 · 广西",
-    "date": "2024.11",
-    "description": "在岩壁上寻找精确的平衡",
+    "location": "白河•北京",
+    "date": "2026.8",
+    "description": "nb峡谷线路“近水楼台”5.12a\n攀登者：青禾",
     "imageUrl": "/payphone-expedition/payphone/climber.jpeg"
   },
   {
