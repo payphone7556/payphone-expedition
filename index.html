@@ -1,9 +1,131 @@
-<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101411"><title>Payphone Expedition | 山野影像</title><meta name="description" content="Payphone Expedition 高山、星空与攀登影像作品。"><link rel="stylesheet" href="style.css"></head>
-<body><header class="header"><a class="brand" href="#home">PAYPHONE <span>EXPEDITION</span></a><button id="menu" aria-label="打开导航" aria-expanded="false">☰</button><nav id="nav"><a href="#works">影像作品</a><a href="#about">关于</a></nav></header>
-<main><section id="home" class="hero"><video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="images/03.jpg"><source src="videos/hero.mp4" type="video/mp4"></video><div class="hero-overlay"></div><div class="hero-content"><div class="eyebrow">MOUNTAINS · CLIMBING · PHOTOGRAPHY</div><h1>INTO THE<br><em>THIN AIR.</em></h1><p>在山野之间，记录每一次出发。</p><a class="hero-link" href="#works">探索影像作品 <span>↓</span></a></div><div class="vertical">PAYPHONE EXPEDITION</div></section>
-<section class="intro"><div class="eyebrow">FIELD NOTES / 影像记录</div><h2>山野之中，<br>留下真实的瞬间。</h2><p>从高山、星空到冰瀑与岩壁，以影像记录探索的路途。</p></section>
-<section id="works" class="works"><div class="section-top"><div><div class="eyebrow">SELECTED WORKS</div><h2>影像作品</h2></div><p>山野、攀登与沿途所见</p></div><div class="filters" role="group" aria-label="作品分类"><button class="active" data-filter="all">全部</button><button data-filter="mountain">山野与星空</button><button data-filter="ice">冰雪</button><button data-filter="climb">攀登</button><button data-filter="field">沿途记录</button></div><div id="gallery" class="gallery"></div><p id="count" class="count"></p><div class="film"><div class="eyebrow">MOTION / 影像记录</div><h2>时间的流动</h2><video controls playsinline preload="metadata" poster="images/03.jpg"><source src="videos/timelapse-0310.mp4" type="video/mp4">浏览器不支持播放视频。</video></div></section>
-<section id="about" class="about"><div><div class="eyebrow">ABOUT PAYPHONE</div><h2>去看山，<br>也去感受世界。</h2><p>这里记录高山、攀登与旅途中的所见。每一张影像，都来自一次亲历。</p></div><img src="images/17.jpg" alt="山野中的摄影师" loading="lazy"></section></main>
-<footer><strong>PAYPHONE EXPEDITION</strong><span>PHOTOGRAPHY · ADVENTURE · MOUNTAINS</span><a href="#home">返回顶部 ↑</a></footer>
-<dialog id="lightbox" aria-label="查看作品"><button id="close" aria-label="关闭">×</button><button id="prev" aria-label="上一张">‹</button><img id="large" alt=""><button id="next" aria-label="下一张">›</button><div id="caption"></div></dialog><script src="app.js"></script></body></html>
+<!DOCTYPE html><html lang="zh-CN"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/payphone-expedition/_next/static/css/index.DkYzNaR_.css" data-rsc-css-href="/payphone-expedition/_next/static/css/index.DkYzNaR_.css" data-precedence="vite-rsc/importer-resources"/><link rel="modulepreload" fetchPriority="low" href="/payphone-expedition/_next/static/chunks/index-CYXpENkg.js"/><script src="/payphone-expedition/_next/static/chunks/rolldown-runtime-C60lm6uB.js" type="module" async=""></script><script src="/payphone-expedition/_next/static/chunks/framework-BgSIrAUN.js" type="module" async=""></script><link rel="modulepreload" href="/payphone-expedition/_next/static/chunks/layout-segment-context-BF28k5dq.js" crossorigin=""/><link rel="modulepreload" href="/payphone-expedition/_next/static/chunks/page-CjXvP9ym.js" crossorigin=""/><title>Payphone Expedition</title><meta name="description" content="风光、天文与高山极限户外摄影作品集。"/><meta property="og:title" content="Payphone Expedition"/><meta property="og:description" content="走入空气稀薄之处，记录高山、风暴与人的尺度。"/><meta property="og:image" content="http://localhost:3000/og.png"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Payphone Expedition"/><meta name="twitter:description" content="走入空气稀薄之处，记录高山、风暴与人的尺度。"/><meta name="twitter:image" content="http://localhost:3000/og.png"/><script>Object.assign(((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}),{params:{},nav:{"pathname":"/","searchParams":[]}})</script><link rel="modulepreload" href="/payphone-expedition/_next/static/chunks/index-CYXpENkg.js" />
+<link rel="preload" href="/payphone-expedition/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-98bbbccb.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/payphone-expedition/_next/static/_vinext_fonts/geist-mono-00e989178794/geist-mono-013b2f2f.woff2" as="font" type="font/woff2" crossorigin />
+<style data-vinext-fonts>/* cyrillic-ext */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/payphone-expedition/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-ff2310f5.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/payphone-expedition/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-875ccdd4.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/payphone-expedition/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-52306abf.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/payphone-expedition/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-001175b1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/payphone-expedition/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-98bbbccb.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Geist Fallback';
+  src: local("Arial");
+  ascent-override: 95.94%;
+  descent-override: 28.16%;
+  line-gap-override: 0.00%;
+  size-adjust: 104.76%;
+}
+
+.__font_geist_19ysh9d { font-family: 'Geist', 'Geist Fallback'; font-style: normal; }
+
+.__variable_geist_19ysh9d { --font-geist-sans: 'Geist', 'Geist Fallback'; }
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/payphone-expedition/_next/static/_vinext_fonts/geist-mono-00e989178794/geist-mono-f6b33328.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/payphone-expedition/_next/static/_vinext_fonts/geist-mono-00e989178794/geist-mono-44e03052.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* symbols2 */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/payphone-expedition/_next/static/_vinext_fonts/geist-mono-00e989178794/geist-mono-0638449e.woff2) format('woff2');
+  unicode-range: U+2000-2001, U+2004-2008, U+200A, U+23B8-23BD, U+2500-259F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/payphone-expedition/_next/static/_vinext_fonts/geist-mono-00e989178794/geist-mono-971fb274.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/payphone-expedition/_next/static/_vinext_fonts/geist-mono-00e989178794/geist-mono-44745446.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/payphone-expedition/_next/static/_vinext_fonts/geist-mono-00e989178794/geist-mono-013b2f2f.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Geist Mono Fallback';
+  src: local("Arial");
+  ascent-override: 74.67%;
+  descent-override: 21.92%;
+  line-gap-override: 0.00%;
+  size-adjust: 134.59%;
+}
+
+.__font_geist_mono_1001rt9 { font-family: 'Geist Mono', 'Geist Mono Fallback'; font-style: normal; }
+
+.__variable_geist_mono_1001rt9 { --font-geist-mono: 'Geist Mono', 'Geist Mono Fallback'; }
+</style>
+</head><body class="__variable_geist_19ysh9d __variable_geist_mono_1001rt9 antialiased"><main class="site-shell"><section class="hero" id="top"><video class="hero-media" autoPlay="" muted="" loop="" playsInline="" poster="/payphone-expedition/payphone/hero-mountain.jpeg"><source src="/payphone-expedition/payphone/hero.mp4" type="video/mp4"/></video><div class="hero-scrim"></div><header class="nav wrap"><a class="brand" href="#top"><span>Payphone Expedition</span><small>Payphone Photograph</small></a><nav aria-label="主导航"><a href="#works">影像</a><a href="#expeditions">攀登</a><a href="#about">关于</a></nav><a class="nav-contact" href="#contact">联系我 <span>↗</span></a></header><div class="hero-content wrap"><div class="hero-kicker"><span></span> <!-- -->高山极限摄影师 · 登山者</div><h1>INTO THE<br/><em>THIN AIR.</em></h1><div class="hero-bottom"><p><span>在空气稀薄之处，记录人类与山野之间<br/></span><span>最真实、最微小的尺度。<br/></span></p><div class="hero-index"><span>01</span><i></i><span>05</span></div></div></div><a class="scroll-cue" href="#works"><span>SCROLL TO EXPLORE</span><i>↓</i></a></section><section class="works section" id="works"><div class="wrap section-heading row-heading"><div><p>SELECTED WORKS / 2023—2026</p><h2>以山为坐标，<br/>寻找<strong>边界之外</strong>。</h2></div><button class="manage-button">＋ 内容管理</button></div><div class="wrap filter-row" role="tablist"><button class="active">全部</button><button class="">登山</button><button class="">徒步</button><button class="">攀岩</button><button class="">攀冰</button><button class="">越野跑</button><button class="">风光</button><button class="">品牌拍摄</button></div><div class="wrap work-grid"><article class="work-card card-0" tabindex="0"><div class="image-wrap"><img src="/payphone-expedition/payphone/night-ridge.jpeg" alt="夜行者"/><span>01</span></div><div class="work-meta"><p>越野跑<!-- --> / <!-- -->四姑娘山 · 四川</p><h3>夜行者</h3><div><span>星光下的最后一段爬升</span><time>2024.08</time></div></div></article><article class="work-card card-1" tabindex="0"><div class="image-wrap"><img src="/payphone-expedition/payphone/climber.jpeg" alt="花岗岩之上"/><span>02</span></div><div class="work-meta"><p>攀岩<!-- --> / <!-- -->阳朔 · 广西</p><h3>花岗岩之上</h3><div><span>在岩壁上寻找精确的平衡</span><time>2024.11</time></div></div></article><article class="work-card card-2" tabindex="0"><div class="image-wrap"><img src="/payphone-expedition/payphone/hero-mountain.jpeg" alt="冰川脊线"/><span>03</span></div><div class="work-meta"><p>登山<!-- --> / <!-- -->贡嘎山区 · 四川</p><h3>冰川脊线</h3><div><span>海拔 5,400 米的风雪窗口</span><time>2025.10</time></div></div></article><article class="work-card card-3" tabindex="0"><div class="image-wrap"><img src="/payphone-expedition/payphone/milky-way.jpeg" alt="银河升起"/><span>04</span></div><div class="work-meta"><p>风光<!-- --> / <!-- -->冷湖 · 青海</p><h3>银河升起</h3><div><span>荒原与夜色的自然光</span><time>2024.05</time></div></div></article><article class="work-card card-4" tabindex="0"><div class="image-wrap"><img src="/payphone-expedition/payphone/ice-climb.jpeg" alt="垂直冰壁"/><span>05</span></div><div class="work-meta"><p>攀冰<!-- --> / <!-- -->双桥沟 · 四川</p><h3>垂直冰壁</h3><div><span>零下十八度，蓝冰上的呼吸</span><time>2025.01</time></div></div></article><article class="work-card card-5" tabindex="0"><div class="image-wrap"><img src="/payphone-expedition/payphone/mountain-panorama.jpeg" alt="风的路径"/><span>06</span></div><div class="work-meta"><p>徒步<!-- --> / <!-- -->洛克线 · 四川</p><h3>风的路径</h3><div><span>穿过稻城的秋季山谷</span><time>2023.10</time></div></div></article></div><div class="image-transition" style="background-image:linear-gradient(180deg,transparent,#080a10),url(/payphone-expedition/payphone/peak-light.jpeg)"><span>Payphone Photograph<!-- --> / FIELD NOTE 01</span></div></section><section class="about section" id="about"><div class="wrap about-grid"><div class="portrait"><img src="/payphone-expedition/payphone/portrait-climb.jpg" alt="高山摄影师在雪山环境中"/><span>ALT. 5,400 M</span></div><div class="about-copy"><p class="eyebrow">PHOTOGRAPHER / MOUNTAINEER</p><h2>走进风暴，<br/>也等待<strong>寂静</strong>。</h2><p class="lead">高山摄影师，阿式攀登者。</p><p>10年野外拍摄，百余次高山行动，积累5—6千米高山经验。我的工作发生在风景与行动的交界：从荒原星空到高海拔岩壁，从一次快速穿越到一条尚未被记录的冰瀑。</p><div class="stats"><div><strong>10</strong><span>年野外拍摄</span></div><div><strong>100+</strong><span>次高山行动</span></div><div><strong>5—6K</strong><span>高山经验 / M</span></div></div><div class="about-links"><a href="#contact">联系与完整介绍 ↗</a></div></div></div></section><section class="map-lab section" id="map-lab"><div class="wrap lab-grid"><div><p class="eyebrow">FIELD MAPPING / CHINA</p><h2>山峰<strong>标注</strong></h2><p class="lab-copy">山峰信息标注，实地拍摄照片</p><p class="map-hint">已标注 <!-- -->3<!-- --> 个点</p></div><div class="china-map" role="img" aria-label="中国地形底图，可点击标注山峰"><span class="map-grid"></span><button class="map-pin" style="left:36%;top:54%" title="查看贡嘎照片">贡嘎</button><button class="map-pin" style="left:48%;top:34%" title="查看雀儿照片">雀儿</button><button class="map-pin" style="left:53%;top:62%" title="查看四姑娘照片">四姑娘</button><span class="map-label">CHINA / TERRAIN INDEX</span></div></div></section><section class="timelapse section" id="timelapse"><div class="wrap timelapse-card"><div><p class="eyebrow">MOTION STUDIES / 04</p><h2><strong>视频</strong></h2><p>一组持续更新的时间影像。点击进入视频集合，逐条观看夜色、云层与山脊的变化。</p><button class="manage-button">进入视频集合 ↗</button></div><button class="timelapse-still" aria-label="打开视频集合"><video class="timelapse-video" muted="" loop="" autoPlay="" playsInline="" poster="/payphone-expedition/payphone/temple-night.jpeg"><source src="/payphone-expedition/payphone/timelapse-0310.mp4" type="video/mp4"/></video><span>VIDEO COLLECTION / <!-- -->01</span></button></div></section><section class="expeditions section" id="expeditions"><div class="wrap expedition-head"><div><p>EXPEDITIONS / FIELD NOTES</p><h2>攀登与<strong>探索</strong></h2></div><p>不仅抵达，也记录路线、天气与判断。<br/>每一次出发，都是一份仍在书写的山野档案。</p></div><div class="expedition-list"><article class="expedition" style="background-image:linear-gradient(90deg,rgba(5,7,13,.92),rgba(5,7,13,.2)),url(/payphone-expedition/payphone/ice-climb.jpeg)"><div class="wrap expedition-row"><span class="ex-num">01</span><div><p>ALPINE CLIMBING</p><h3>九海子卫峰攀登报告</h3><small>四川 · 九海子</small></div><p class="ex-desc">一次关于冰壁、雪坡与未登峰的高海拔尝试。沿着冰雪路线建立保护，在天气窗口关闭前完成撤退。</p><time>2025 / 08</time><button aria-label="查看九海子卫峰攀登报告">↗</button></div></article><article class="expedition" style="background-image:linear-gradient(90deg,rgba(5,7,13,.92),rgba(5,7,13,.2)),url(/payphone-expedition/payphone/icefall.jpeg)"><div class="wrap expedition-row"><span class="ex-num">02</span><div><p>ICE CLIMBING</p><h3>瓦屋山冰瀑布探索</h3><small>四川 · 瓦屋山</small></div><p class="ex-desc">进入无公开攀登记录的峡谷，完成冰况与接近路线记录。</p><time>2025 / 02</time><button aria-label="查看瓦屋山冰瀑布探索">↗</button></div></article><article class="expedition" style="background-image:linear-gradient(90deg,rgba(5,7,13,.92),rgba(5,7,13,.2)),url(/payphone-expedition/payphone/peak-light.jpeg)"><div class="wrap expedition-row"><span class="ex-num">03</span><div><p>NEW TERRAIN</p><h3>大瓦山溶洞冰瀑布首攀</h3><small>四川 · 大瓦山</small></div><p class="ex-desc">在溶洞与冰瀑之间寻找新的线路，记录一段尚未被讲述的地形。</p><time>2024 / 07</time><button aria-label="查看大瓦山溶洞冰瀑布首攀">↗</button></div></article></div><div class="wrap expedition-more"><button class="manage-button">查看全部探索<!-- --> ↗</button></div></section><footer class="contact" id="contact"><div class="contact-glow"></div><div class="wrap contact-inner"><p>AVAILABLE FOR SELECTED PROJECTS / 2026</p><h2>下一次，<br/>去<strong>更远的地方</strong>。</h2><div class="contact-links"><a href="mailto:hello@zhouyu.photo">hello@zhouyu.photo<!-- --> <span>↗</span></a><a href="https://www.xiaohongshu.com/" target="_blank" rel="noreferrer" class="footer-xhs"><img src="/payphone-expedition/payphone/xiaohongshu-qr.jpg" alt="小红书二维码"/>小红书 / Payphone</a></div><div class="footer-line"><span>© 2026 <!-- -->Payphone Expedition</span><div><a href="https://www.xiaohongshu.com/" target="_blank" rel="noreferrer">XIAOHONGSHU</a></div><span>Payphone Photograph</span></div></div></footer></main><script type="module" src="/payphone-expedition/_next/static/chunks/index-CYXpENkg.js" id="_R_" async=""></script><script>((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).rsc.push("2:I[\"1fd9b6cabab7\",[],\"Children\",1]\n")</script><script>((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).rsc.push("3:I[\"d85afe0f8594\",[],\"GlobalErrorBoundary\",1]\n")</script><script>((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).rsc.push("4:I[\"1e324b60c542\",[],\"default\",1]\n")</script><script>((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).rsc.push("5:I[\"d85afe0f8594\",[],\"ErrorBoundary\",1]\n")</script><script>((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).rsc.push("6:I[\"19edad45e236\",[],\"LayoutSegmentProvider\",1]\n")</script><script>((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).rsc.push("7:I[\"1fd9b6cabab7\",[],\"Slot\",1]\n")</script><script>((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).rsc.push("8:I[\"29d3b5008aca\",[],\"AppRouterScrollTarget\",1]\n")</script><script>((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).rsc.push("9:I[\"d85afe0f8594\",[],\"RedirectBoundary\",1]\n")</script><script>((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).rsc.push(":HL[\"/payphone-expedition/_next/static/css/index.DkYzNaR_.css\",\"style\"     ]\n")</script><script>((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).rsc.push("0:{\"__route\":\"route:/\",\"__interceptionContext\":null,\"__layoutIds\":[\"layout:/\"],\"__rootLayout\":\"/\",\"__sourcePage\":\"/page\",\"page:/\":\"$L1\",\"layout:/\":[[[[\"$\",\"link\",\"css:/payphone-expedition/_next/static/css/index.DkYzNaR_.css\",{\"rel\":\"stylesheet\",\"precedence\":\"vite-rsc/importer-resources\",\"href\":\"/payphone-expedition/_next/static/css/index.DkYzNaR_.css\",\"data-rsc-css-href\":\"/payphone-expedition/_next/static/css/index.DkYzNaR_.css\"}],\"$undefined\"],[\"$\",\"html\",null,{\"lang\":\"zh-CN\",\"children\":[\"$\",\"body\",null,{\"className\":\"__variable_geist_19ysh9d __variable_geist_mono_1001rt9 antialiased\",\"children\":[\"$\",\"$L2\",null,{}]}]}]],null],\"route:/\":[[[\"$\",\"meta\",null,{\"charSet\":\"utf-8\"}],[[\"$\",\"title\",\"0\",{\"children\":\"Payphone Expedition\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"风光、天文与高山极限户外摄影作品集。\"}],[\"$\",\"meta\",\"2\",{\"property\":\"og:title\",\"content\":\"Payphone Expedition\"}],[\"$\",\"meta\",\"3\",{\"property\":\"og:description\",\"content\":\"走入空气稀薄之处，记录高山、风暴与人的尺度。\"}],[\"$\",\"meta\",\"4\",{\"property\":\"og:image\",\"content\":\"http://localhost:3000/og.png\"}],[\"$\",\"meta\",\"5\",{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"}],[\"$\",\"meta\",\"6\",{\"name\":\"twitter:title\",\"content\":\"Payphone Expedition\"}],[\"$\",\"meta\",\"7\",{\"name\":\"twitter:description\",\"content\":\"走入空气稀薄之处，记录高山、风暴与人的尺度。\"}],[\"$\",\"meta\",\"8\",{\"name\":\"twitter:image\",\"content\":\"http://localhost:3000/og.png\"}]],[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}]]],[\"$\",\"$L3\",null,{\"fallback\":\"$4\",\"children\":[\"$\",\"$L5\",null,{\"fallback\":\"$4\",\"children\":[\"$\",\"$L6\",null,{\"providerId\":\"layout:/\",\"segmentMap\":{\"children\":[]},\"children\":[\"$\",\"$L7\",null,{\"id\":\"layout:/\",\"parallelSlots\":\"$undefined\",\"children\":[\"$\",\"$L8\",null,{\"children\":[\"$\",\"$L9\",null,{\"children\":[[\"$\",\"$L6\",null,{\"providerId\":\"page:/\",\"segmentMap\":{\"children\":[\"__PAGE__\"]},\"children\":[\"$\",\"$L7\",null,{\"id\":\"page:/\"}]}],null]}]}]}]}]}]}],null,null],\"__layoutFlags\":{\"layout:/\":\"s\"},\"__artifactCompatibility\":{\"schemaVersion\":1,\"graphVersion\":\"app-route-graph:1177fd80f83fa7b0\",\"deploymentVersion\":\"2f8afde8-3485-44eb-a898-39d57faa919b\",\"appElementsSchemaVersion\":1,\"rscPayloadSchemaVersion\":1,\"rootBoundaryId\":\"/\",\"renderEpoch\":null},\"__renderObservation\":{\"schemaVersion\":1,\"output\":{\"kind\":\"app-rsc\",\"mountedSlotsFingerprint\":null,\"renderEpoch\":null,\"rootBoundaryId\":\"/\",\"routeId\":\"route:/\"},\"completeness\":\"partial\",\"boundaryOutcome\":{\"kind\":\"unknown\"},\"requestApis\":[{\"kind\":\"connection\",\"status\":\"unknown\"},{\"kind\":\"cookies\",\"status\":\"unknown\"},{\"kind\":\"draftMode\",\"status\":\"unknown\"},{\"kind\":\"headers\",\"status\":\"unknown\"},{\"kind\":\"params\",\"status\":\"unknown\"},{\"kind\":\"searchParams\",\"status\":\"unknown\"}],\"dynamicFetches\":[],\"cacheTags\":[\"/\",\"_N_T_/\",\"_N_T_/index\",\"_N_T_/layout\",\"_N_T_/page\"],\"pathTags\":[\"/\"],\"cacheability\":\"unknown\",\"downgrade\":{\"target\":\"freshRender\",\"reasons\":[{\"code\":\"CP_DOWNGRADE_CACHEABILITY_UNKNOWN\",\"target\":\"freshRender\"},{\"code\":\"CP_DOWNGRADE_INCOMPLETE_OBSERVATION\",\"completeness\":\"partial\",\"target\":\"freshRender\"},{\"code\":\"CP_DOWNGRADE_UNKNOWN_REQUEST_API\",\"requestApi\":\"connection\",\"target\":\"freshRender\"},{\"code\":\"CP_DOWNGRADE_UNKNOWN_REQUEST_API\",\"requestApi\":\"cookies\",\"target\":\"freshRender\"},{\"code\":\"CP_DOWNGRADE_UNKNOWN_REQUEST_API\",\"requestApi\":\"draftMode\",\"target\":\"freshRender\"},{\"code\":\"CP_DOWNGRADE_UNKNOWN_REQUEST_API\",\"requestApi\":\"headers\",\"target\":\"freshRender\"},{\"code\":\"CP_DOWNGRADE_UNKNOWN_REQUEST_API\",\"requestApi\":\"params\",\"target\":\"freshRender\"},{\"code\":\"CP_DOWNGRADE_UNKNOWN_REQUEST_API\",\"requestApi\":\"searchParams\",\"target\":\"freshRender\"}],\"fallback\":{\"kind\":\"breakerFallback\",\"code\":\"CP_PRIVATE_DYNAMIC_DOWNGRADE\",\"mode\":\"renderFresh\",\"scope\":\"affectedOutput\",\"fields\":{\"reasonCodes\":[\"CP_DOWNGRADE_CACHEABILITY_UNKNOWN\",\"CP_DOWNGRADE_INCOMPLETE_OBSERVATION\",\"CP_DOWNGRADE_UNKNOWN_REQUEST_API\",\"CP_DOWNGRADE_UNKNOWN_REQUEST_API\",\"CP_DOWNGRADE_UNKNOWN_REQUEST_API\",\"CP_DOWNGRADE_UNKNOWN_REQUEST_API\",\"CP_DOWNGRADE_UNKNOWN_REQUEST_API\",\"CP_DOWNGRADE_UNKNOWN_REQUEST_API\"],\"target\":\"freshRender\"}},\"isPublicCacheCandidate\":false}}}\n")</script><script>((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).rsc.push("a:I[\"6efdf509a785\",[],\"default\",1]\n")</script><script>((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).rsc.push("1:[\"$\",\"$La\",null,{\"params\":\"$@b\",\"searchParams\":\"$@c\"}]\n")</script><script>((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).rsc.push("b:{}\n")</script><script>((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).rsc.push("c:{}\n")</script><script>Object.assign(((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}),{"initialCacheKind":"dynamic"});((self[Symbol.for("vinext.navigationRuntime")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}).done=true</script></body></html>
