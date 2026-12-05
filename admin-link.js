@@ -1,0 +1,1 @@
+document.addEventListener('click',event=>{const b=event.target.closest('button');if(b&&b.textContent.includes('内容管理')){event.preventDefault();event.stopImmediatePropagation();window.location.href='/payphone-expedition/admin.html'}},true);
