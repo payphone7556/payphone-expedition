@@ -211,26 +211,6 @@
     "imageUrl": "/payphone-expedition/images/28.jpg"
   },
   {
-    "id": "restored-29",
-    "kind": "photo",
-    "title": "摄影作品 29",
-    "category": "风光",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/29.jpg"
-  },
-  {
-    "id": "restored-30",
-    "kind": "photo",
-    "title": "摄影作品 30",
-    "category": "风光",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/30.jpg"
-  },
-  {
     "id": "restored-31",
     "kind": "photo",
     "title": "摄影作品 31",
@@ -283,20 +263,20 @@
   {
     "id": "restored-36",
     "kind": "photo",
-    "title": "摄影作品 36",
-    "category": "登山",
-    "location": "",
-    "date": "",
+    "title": "热伤风",
+    "category": "攀岩",
+    "location": "白河•北京",
+    "date": "2026.6",
     "description": "",
     "imageUrl": "/payphone-expedition/images/36.jpg"
   },
   {
     "id": "restored-37",
     "kind": "photo",
-    "title": "摄影作品 37",
-    "category": "登山",
-    "location": "",
-    "date": "",
+    "title": "攀登者小杨",
+    "category": "攀岩",
+    "location": "白河•北京",
+    "date": "2026.6",
     "description": "",
     "imageUrl": "/payphone-expedition/images/37.jpg"
   },
