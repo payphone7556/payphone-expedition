@@ -1,5 +1,16 @@
 [
   {
+    "id": "w6",
+    "kind": "photo",
+    "title": "近水楼台",
+    "category": "攀岩",
+    "location": "白河•北京",
+    "date": "2026.8",
+    "description": "nb峡谷线路“近水楼台”5.12a\n攀登者：青禾",
+    "imageUrl": "/payphone-expedition/payphone/climber.jpeg",
+    "starred": true
+  },
+  {
     "id": "w1",
     "kind": "photo",
     "title": "巴朗山月出",
@@ -30,52 +41,12 @@
     "imageUrl": "/payphone-expedition/payphone/milky-way.jpeg"
   },
   {
-    "id": "w6",
-    "kind": "photo",
-    "title": "近水楼台",
-    "category": "攀岩",
-    "location": "白河•北京",
-    "date": "2026.8",
-    "description": "nb峡谷线路“近水楼台”5.12a\n攀登者：青禾",
-    "imageUrl": "/payphone-expedition/payphone/climber.jpeg"
-  },
-  {
-    "id": "restored-1",
-    "kind": "photo",
-    "title": "摄影作品 01",
-    "category": "攀冰",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/01.jpg"
-  },
-  {
-    "id": "restored-2",
-    "kind": "photo",
-    "title": "摄影作品 02",
-    "category": "风光",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/02.jpg"
-  },
-  {
-    "id": "restored-3",
-    "kind": "photo",
-    "title": "摄影作品 03",
-    "category": "风光",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/03.jpg"
-  },
-  {
     "id": "restored-4",
     "kind": "photo",
-    "title": "摄影作品 04",
+    "title": "幺妹峰月照金山",
     "category": "风光",
-    "location": "",
-    "date": "",
+    "location": "四姑娘山•四川",
+    "date": "2025.6",
     "description": "",
     "imageUrl": "/payphone-expedition/images/04.jpg"
   },
