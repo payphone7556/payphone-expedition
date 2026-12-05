@@ -73,7 +73,7 @@
   {
     "id": "restored-9",
     "kind": "photo",
-    "title": "长江雨星河",
+    "title": "长江源星河",
     "category": "风光",
     "location": "格拉丹东•青海",
     "date": "2022.7",
@@ -81,62 +81,22 @@
     "imageUrl": "/payphone-expedition/images/09.jpg"
   },
   {
-    "id": "restored-10",
-    "kind": "photo",
-    "title": "摄影作品 10",
-    "category": "攀冰",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/10.jpg"
-  },
-  {
     "id": "restored-11",
     "kind": "photo",
-    "title": "摄影作品 11",
+    "title": "大瓦山四方洞",
     "category": "攀冰",
-    "location": "",
-    "date": "",
+    "location": "大瓦山•四川",
+    "date": "2025.2",
     "description": "",
     "imageUrl": "/payphone-expedition/images/11.jpg"
   },
   {
-    "id": "restored-12",
-    "kind": "photo",
-    "title": "摄影作品 12",
-    "category": "徒步",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/12.jpg"
-  },
-  {
-    "id": "restored-13",
-    "kind": "photo",
-    "title": "摄影作品 13",
-    "category": "徒步",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/13.jpg"
-  },
-  {
-    "id": "restored-14",
-    "kind": "photo",
-    "title": "摄影作品 14",
-    "category": "攀冰",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/14.jpg"
-  },
-  {
     "id": "restored-15",
     "kind": "photo",
-    "title": "摄影作品 15",
+    "title": "竹庆金山",
     "category": "风光",
-    "location": "",
-    "date": "",
+    "location": "竹庆雪山•甘孜",
+    "date": "2024.8",
     "description": "",
     "imageUrl": "/payphone-expedition/images/15.jpg"
   },
@@ -149,16 +109,6 @@
     "date": "",
     "description": "",
     "imageUrl": "/payphone-expedition/images/16.jpg"
-  },
-  {
-    "id": "restored-17",
-    "kind": "photo",
-    "title": "摄影作品 17",
-    "category": "徒步",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/17.jpg"
   },
   {
     "id": "restored-18",
