@@ -61,42 +61,22 @@
     "imageUrl": "/payphone-expedition/images/05.jpg"
   },
   {
-    "id": "restored-6",
-    "kind": "photo",
-    "title": "摄影作品 06",
-    "category": "风光",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/06.jpg"
-  },
-  {
     "id": "restored-7",
     "kind": "photo",
-    "title": "摄影作品 07",
+    "title": "贡嘎倒影",
     "category": "风光",
-    "location": "",
-    "date": "",
+    "location": "贡嘎雪山•四川",
+    "date": "2020.8",
     "description": "",
     "imageUrl": "/payphone-expedition/images/07.jpg"
   },
   {
-    "id": "restored-8",
-    "kind": "photo",
-    "title": "摄影作品 08",
-    "category": "风光",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/08.jpg"
-  },
-  {
     "id": "restored-9",
     "kind": "photo",
-    "title": "摄影作品 09",
+    "title": "长江雨星河",
     "category": "风光",
-    "location": "",
-    "date": "",
+    "location": "格拉丹东•青海",
+    "date": "2022.7",
     "description": "",
     "imageUrl": "/payphone-expedition/images/09.jpg"
   },
