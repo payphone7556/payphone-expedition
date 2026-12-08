@@ -46,3 +46,9 @@
 .alpine .field-frame .accent-mark{top:48%;left:auto;right:5%}
 .coast .field-frame .accent-mark{top:42%;left:5%;right:auto}
 .night .field-frame .field-sign.accent-mark{left:4%;bottom:19%;width:auto;max-width:none;white-space:normal;max-inline-size:8em;text-align:left}
+
+/* Transparent marks remain visible against their photographs. */
+.field-rule .opening-mark{width:clamp(56px,8vw,100px);height:auto;object-fit:contain;background:transparent;padding:0}
+.field-rule .field-sign.opening-mark{width:auto;white-space:nowrap;text-transform:uppercase;letter-spacing:.08em;font-size:clamp(9px,1vw,12px)}
+.trail .field-frame .center-mark{filter:brightness(0) invert(1)}
+.trail .field-rule .opening-mark{filter:brightness(0) invert(1)}
