@@ -161,56 +161,6 @@
     "imageUrl": "/payphone-expedition/images/23.jpg"
   },
   {
-    "id": "restored-31",
-    "kind": "photo",
-    "title": "摄影作品 31",
-    "category": "徒步",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/31.jpg"
-  },
-  {
-    "id": "restored-32",
-    "kind": "photo",
-    "title": "摄影作品 32",
-    "category": "徒步",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/32.jpg"
-  },
-  {
-    "id": "restored-33",
-    "kind": "photo",
-    "title": "摄影作品 33",
-    "category": "徒步",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/33.jpg"
-  },
-  {
-    "id": "restored-34",
-    "kind": "photo",
-    "title": "摄影作品 34",
-    "category": "徒步",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/34.jpg"
-  },
-  {
-    "id": "restored-35",
-    "kind": "photo",
-    "title": "摄影作品 35",
-    "category": "风光",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/35.jpg"
-  },
-  {
     "id": "restored-36",
     "kind": "photo",
     "title": "热伤风",
@@ -223,7 +173,7 @@
   {
     "id": "restored-37",
     "kind": "photo",
-    "title": "攀登者小杨",
+    "title": "抱石小杨",
     "category": "攀岩",
     "location": "白河•北京",
     "date": "2026.6",
