@@ -55,3 +55,9 @@
 
 .night .field-frame .center-mark{top:22%}
 .trail .field-frame .center-mark{top:20%}
+
+.topics-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.5vw,20px)}
+.topics-cards .topic-card{min-height:0;aspect-ratio:4/3}
+.topics-cards .topic-card-info{padding:clamp(12px,1.8vw,24px)}
+.topics-cards .topic-card h3{font-size:clamp(16px,1.7vw,25px)}
+@media(max-width:600px){.topics-cards{gap:7px}.topics-cards .topic-card{aspect-ratio:3/4}.topics-cards .topic-card-info{padding:8px}.topics-cards .topic-card h3{font-size:12px;line-height:1.2}.topics-cards .topic-kicker,.topics-cards .topic-card-desc,.topics-cards .topic-open{display:none}}
