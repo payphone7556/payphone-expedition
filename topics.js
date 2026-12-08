@@ -84,7 +84,7 @@
      if (index === 0 || index === rows.length-1) {
        const top = index === 0;
        const rule = make('div','field-rule '+(top?'opening':'closing'));
-       if(top) rule.append(make('i'),make('h2','',title));
+       if(top) rule.append(wordmark('opening-mark'),make('i'),make('h2','',title));
        else rule.append(make('span','',style.sub),make('i'));
        strip.append(rule);
      }
