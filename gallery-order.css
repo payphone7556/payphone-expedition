@@ -45,3 +45,7 @@
 .work-grid.featured-preview .work-meta h3{font-size:clamp(12px,1.15vw,18px)}
 .work-grid.featured-preview .work-meta div{display:none}
 @media(max-width:600px){.work-grid.featured-preview,.work-grid.featured-preview.gallery-packed{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.work-grid.featured-preview .work-meta p{display:none}.work-grid.featured-preview .work-meta h3{font-size:11px;line-height:1.35}.work-grid.featured-preview .image-wrap span{font-size:10px}}
+
+.work-grid.featured-preview .work-card:nth-child(n){grid-column:auto;grid-row:1}
+.work-grid.featured-preview .work-card.featured-lead{grid-column:2 / 4}
+.work-grid.featured-preview .work-card:not(.featured-lead){grid-column:auto}
