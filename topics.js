@@ -1,5 +1,94 @@
 (()=>{const base='/payphone-expedition/';const make=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e};let stories=[],photos=[],expanded=false;const escClose=e=>{if(e.key==='Escape'){const viewer=document.querySelector('.topic-lightbox');if(viewer)viewer.remove();else document.querySelector('.topic-overlay')?.remove()}};document.addEventListener('keydown',escClose);
- function showImage(photo){const viewer=make('div','topic-lightbox');viewer.setAttribute('role','dialog');viewer.setAttribute('aria-modal','true');viewer.setAttribute('aria-label',photo.title||'查看照片');const close=make('button','topic-lightbox-close','关闭');close.type='button';close.onclick=()=>viewer.remove();const img=make('img');img.src=photo.imageUrl;img.alt=photo.title||'专题照片';viewer.append(close,img);viewer.onclick=e=>{if(e.target===viewer)viewer.remove()};document.body.append(viewer);close.focus()} function showStory(story){const map=new Map(photos.map(p=>[p.id,p]));const members=story.photoIds.map(id=>map.get(id)).filter(Boolean);const cover=map.get(story.coverId)||members[0];const overlay=make('div','topic-overlay');overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label',story.title);const close=make('button','topic-close','关闭');close.onclick=()=>overlay.remove();const page=make('article','topic-page');const hero=make('div','topic-cover');if(cover){const img=make('img');img.src=cover.imageUrl;img.alt=cover.title||story.title;hero.append(img)}const heading=make('div','topic-cover-text');heading.append(make('p','topic-kicker','PAYPHONE PHOTOGRAPH  /  FIELD STORY'),make('h2','',story.title));if(story.description)heading.append(make('p','topic-intro',story.description));hero.append(heading);page.append(hero);const intro=make('div','topic-editorial');intro.append(make('span','topic-side','PHOTO ESSAY\nA STORY TOLD IN IMAGES'),make('div','topic-editorial-copy',story.description||'一组关于攀登与山野的影像记录。'));page.append(intro);const grid=make('div','topic-grid');members.forEach((p,i)=>{const figure=make('figure','topic-figure topic-frame-'+(i%10));const img=make('img');img.src=p.imageUrl;img.alt=p.title||story.title;img.loading='lazy';const markWide=()=>{if(i%6===0&&img.naturalWidth/img.naturalHeight>=1.3)figure.classList.add('topic-wide')};img.addEventListener('load',markWide);if(img.complete&&img.naturalWidth)markWide();const imageButton=make('button','topic-image-button');imageButton.type='button';imageButton.setAttribute('aria-label','查看完整照片：'+(p.title||story.title));imageButton.onclick=()=>showImage(p);imageButton.append(img);figure.append(imageButton);grid.append(figure)});page.append(grid,make('footer','topic-end','PAYPHONE PHOTOGRAPH  /  '+story.title));overlay.append(close,page);overlay.onclick=e=>{if(e.target===overlay)overlay.remove()};document.body.append(overlay);close.focus();}
+ function showImage(photo){const viewer=make('div','topic-lightbox');viewer.setAttribute('role','dialog');viewer.setAttribute('aria-modal','true');viewer.setAttribute('aria-label',photo.title||'查看照片');const close=make('button','topic-lightbox-close','关闭');close.type='button';close.onclick=()=>viewer.remove();const img=make('img');img.src=photo.imageUrl;img.alt=photo.title||'专题照片';viewer.append(close,img);viewer.onclick=e=>{if(e.target===viewer)viewer.remove()};document.body.append(viewer);close.focus()} 
+ const editions = {"shitiaoshan-trad":{"title":"Shitiaoshan","sub":"Traditional climbing","theme":"night","note":"After dusk","copy":"Tape around the fingers. Metal at the waist. A headlamp picks out a seam in the rock.","rows":[[2],[1,3,5],[4],[6,7],[8]],"ids":["restored-40","restored-41","restored-42","restored-43","restored-44","ef8bd1d1-84c4-40a9-8546-992c6b58f8d1","96865b7b-13bc-465e-b345-a8dff9fa3375","c526d0b7-2c48-4586-9832-a276cec0f28d"],"originalTitle":"石条山传统攀","brand":null},"brand-pelliot-anyemaqin":{"title":"Anyemaqen","sub":"Alpine field notes","theme":"alpine","note":"Glacier traverse","copy":"A rope hangs between the climbers. Behind them, the ridge disappears into cloud.","rows":[[3],[2,15,1],[4,6],[5,13,14],[8,11],[7,9,10],[12]],"ids":["brand-pelliot-anyemaqin-01","brand-pelliot-anyemaqin-02","brand-pelliot-anyemaqin-03","brand-pelliot-anyemaqin-04","brand-pelliot-anyemaqin-05","brand-pelliot-anyemaqin-06","brand-pelliot-anyemaqin-07","brand-pelliot-anyemaqin-08","brand-pelliot-anyemaqin-09","brand-pelliot-anyemaqin-10","brand-pelliot-anyemaqin-11","brand-pelliot-anyemaqin-12","brand-pelliot-anyemaqin-13","brand-pelliot-anyemaqin-14","brand-pelliot-anyemaqin-15"],"originalTitle":"伯希和 · 阿尼玛卿","brand":"pelliot"},"brand-pelliot-yunnan":{"title":"Yunnan","sub":"Trail running","theme":"trail","note":"On the ridge","copy":"Two runners cross the loose scree. Further along the ridge, the rock gives way to open sky.","rows":[[2],[1,3],[4,5],[6,7,8],[9,10],[11,12],[16,17,18],[14,15],[13]],"ids":["brand-pelliot-yunnan-01","brand-pelliot-yunnan-02","brand-pelliot-yunnan-03","brand-pelliot-yunnan-04","brand-pelliot-yunnan-05","brand-pelliot-yunnan-06","brand-pelliot-yunnan-07","brand-pelliot-yunnan-08","brand-pelliot-yunnan-09","brand-pelliot-yunnan-10","brand-pelliot-yunnan-11","brand-pelliot-yunnan-12","brand-pelliot-yunnan-13","brand-pelliot-yunnan-14","brand-pelliot-yunnan-15","brand-pelliot-yunnan-16","brand-pelliot-yunnan-17","brand-pelliot-yunnan-18"],"originalTitle":"伯希和 · 云南","brand":"pelliot"},"brand-dengxian-dongshan":{"title":"Dongshan","sub":"Coastal field notes","theme":"coast","note":"Along the shore","copy":"Dark rock breaks the surface. The path follows the water around the headland.","rows":[[4],[1,2,3],[5,6],[7,9,10],[11,12],[14,15,13],[8]],"ids":["brand-dengxian-dongshan-01","brand-dengxian-dongshan-02","brand-dengxian-dongshan-03","brand-dengxian-dongshan-04","brand-dengxian-dongshan-05","brand-dengxian-dongshan-06","brand-dengxian-dongshan-07","brand-dengxian-dongshan-08","brand-dengxian-dongshan-09","brand-dengxian-dongshan-10","brand-dengxian-dongshan-11","brand-dengxian-dongshan-12","brand-dengxian-dongshan-13","brand-dengxian-dongshan-14","brand-dengxian-dongshan-15"],"originalTitle":"等线 · 福建东山","brand":"octerra"}};
+ const ratios = {"restored-40":0.75,"restored-41":1.49953,"restored-42":0.66687,"restored-43":0.75,"restored-44":0.75,"ef8bd1d1-84c4-40a9-8546-992c6b58f8d1":0.75,"96865b7b-13bc-465e-b345-a8dff9fa3375":1.49966,"c526d0b7-2c48-4586-9832-a276cec0f28d":1.49966,"brand-pelliot-anyemaqin-01":0.66636,"brand-pelliot-anyemaqin-02":0.66682,"brand-pelliot-anyemaqin-03":1.49966,"brand-pelliot-anyemaqin-04":1.49966,"brand-pelliot-anyemaqin-05":1.49966,"brand-pelliot-anyemaqin-06":0.75,"brand-pelliot-anyemaqin-07":0.66682,"brand-pelliot-anyemaqin-08":0.75,"brand-pelliot-anyemaqin-09":1.49966,"brand-pelliot-anyemaqin-10":1.49966,"brand-pelliot-anyemaqin-11":1.49966,"brand-pelliot-anyemaqin-12":1.49966,"brand-pelliot-anyemaqin-13":0.75,"brand-pelliot-anyemaqin-14":0.75,"brand-pelliot-anyemaqin-15":1.33333,"brand-pelliot-yunnan-01":0.66682,"brand-pelliot-yunnan-02":1.49966,"brand-pelliot-yunnan-03":0.66636,"brand-pelliot-yunnan-04":1.49966,"brand-pelliot-yunnan-05":0.66682,"brand-pelliot-yunnan-06":0.66682,"brand-pelliot-yunnan-07":0.66682,"brand-pelliot-yunnan-08":1.49966,"brand-pelliot-yunnan-09":1.49966,"brand-pelliot-yunnan-10":1.49966,"brand-pelliot-yunnan-11":1.49966,"brand-pelliot-yunnan-12":0.66682,"brand-pelliot-yunnan-13":1.49966,"brand-pelliot-yunnan-14":0.75,"brand-pelliot-yunnan-15":1.49966,"brand-pelliot-yunnan-16":1.49966,"brand-pelliot-yunnan-17":0.75,"brand-pelliot-yunnan-18":0.75,"brand-dengxian-dongshan-01":0.66682,"brand-dengxian-dongshan-02":0.64818,"brand-dengxian-dongshan-03":0.66682,"brand-dengxian-dongshan-04":1.49966,"brand-dengxian-dongshan-05":1.49966,"brand-dengxian-dongshan-06":0.66682,"brand-dengxian-dongshan-07":1.49966,"brand-dengxian-dongshan-08":1.49966,"brand-dengxian-dongshan-09":0.66091,"brand-dengxian-dongshan-10":0.66682,"brand-dengxian-dongshan-11":0.66682,"brand-dengxian-dongshan-12":1.49966,"brand-dengxian-dongshan-13":1.49966,"brand-dengxian-dongshan-14":0.63864,"brand-dengxian-dongshan-15":0.66682};
+ function showStory(story) {
+   const style = editions[story.id];
+   if (!style) return showStandardStory(story);
+   const byId = new Map(photos.map(photo => [photo.id, photo]));
+   const ids = story.photoIds.filter(id => byId.has(id));
+   const rows = [];
+   // Keep the curated sequence while the editor's original relative order is intact.
+   const original = style.ids.filter(id => ids.includes(id));
+   const existing = ids.filter(id => style.ids.includes(id));
+   const curated = existing.every((id, i) => id === original[i]);
+   if (curated) {
+     style.rows.forEach(row => {
+       const group = row.map(number => style.ids[number - 1]).filter(id => ids.includes(id));
+       if (group.length) rows.push(group);
+     });
+   }
+   const extra = curated ? ids.filter(id => !style.ids.includes(id)) : ids.slice();
+   while (extra.length) rows.push(extra.splice(0, rows.length ? 3 : 1));
+   const overlay = make('div', 'topic-overlay');
+   overlay.setAttribute('role', 'dialog');
+   overlay.setAttribute('aria-modal', 'true');
+   overlay.setAttribute('aria-label', story.title);
+   const trigger = document.activeElement;
+   const close = make('button', 'topic-close', '关闭');
+   close.type = 'button';
+   close.onclick = () => { overlay.remove(); trigger?.focus(); };
+   const page = make('article', 'field-edition '+style.theme);
+   const wordmark = place => {
+     if (!style.brand) return make('span', 'field-sign '+place, 'Payphone Expedition');
+     const img = make('img', 'field-logo '+place);
+     img.src = base+'field-assets/'+style.brand+'.png';
+     img.alt = style.brand === 'pelliot' ? 'PELLIOT' : 'OC TERRA';
+     return img;
+   };
+   const title = story.title === style.originalTitle ? style.title : story.title;
+   rows.forEach((group, index) => {
+     const strip = make('div','field-strip');
+     const mid = Math.floor(rows.length / 2);
+     if (index === 1) {
+       const imprint = make('div','field-imprint');
+       for (let i=0;i<5;i++) imprint.append(make('span','','Payphone Expedition'));
+       imprint.setAttribute('aria-hidden','true');
+       page.append(imprint);
+       if (story.description) page.append(make('p','field-description',story.description));
+     }
+     if (index === mid && mid > 0) {
+       const note = make('aside','field-note');
+       note.append(wordmark('minor'), make('span','',style.note),make('p','',style.copy));
+       page.append(note);
+     }
+     group.forEach(id => {
+       const photo = byId.get(id);
+       const button = make('button','field-frame');
+       const ratio = ratios[id] || 1;
+       button.style.flexGrow = ratio;
+       button.type = 'button';
+       button.onclick = () => showImage(photo);
+       const img = make('img');
+       img.alt = photo.title || story.title;
+       img.style.aspectRatio = String(ratio);
+       img.loading = index === 0 ? 'eager' : 'lazy';
+       img.onload = () => {
+         const actual = img.naturalWidth/img.naturalHeight;
+         button.style.flexGrow = actual;
+         img.style.aspectRatio = String(actual);
+       };
+       img.src = photo.imageUrl;
+       button.append(img);
+       strip.append(button);
+     });
+     if (index === 0 || index === rows.length-1) {
+       const top = index === 0;
+       const rule = make('div','field-rule '+(top?'opening':'closing'));
+       if(top) rule.append(wordmark('major'),make('i'),make('h2','',title));
+       else rule.append(make('span','',style.sub),make('i'),wordmark('endmark'));
+       strip.append(rule);
+     }
+     page.append(strip);
+   });
+   if(rows.length < 2 && story.description) page.append(make('p','field-description',story.description));
+   overlay.append(close,page);
+   overlay.onclick = e => { if(e.target===overlay) close.click(); };
+   document.body.append(overlay);
+   close.focus();
+ }
+
+ function showStandardStory(story){const map=new Map(photos.map(p=>[p.id,p]));const members=story.photoIds.map(id=>map.get(id)).filter(Boolean);const cover=map.get(story.coverId)||members[0];const overlay=make('div','topic-overlay');overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label',story.title);const close=make('button','topic-close','关闭');close.onclick=()=>overlay.remove();const page=make('article','topic-page');const hero=make('div','topic-cover');if(cover){const img=make('img');img.src=cover.imageUrl;img.alt=cover.title||story.title;hero.append(img)}const heading=make('div','topic-cover-text');heading.append(make('p','topic-kicker','PAYPHONE PHOTOGRAPH  /  FIELD STORY'),make('h2','',story.title));if(story.description)heading.append(make('p','topic-intro',story.description));hero.append(heading);page.append(hero);const intro=make('div','topic-editorial');intro.append(make('span','topic-side','PHOTO ESSAY\nA STORY TOLD IN IMAGES'),make('div','topic-editorial-copy',story.description||'一组关于攀登与山野的影像记录。'));page.append(intro);const grid=make('div','topic-grid');members.forEach((p,i)=>{const figure=make('figure','topic-figure topic-frame-'+(i%10));const img=make('img');img.src=p.imageUrl;img.alt=p.title||story.title;img.loading='lazy';const markWide=()=>{if(i%6===0&&img.naturalWidth/img.naturalHeight>=1.3)figure.classList.add('topic-wide')};img.addEventListener('load',markWide);if(img.complete&&img.naturalWidth)markWide();const imageButton=make('button','topic-image-button');imageButton.type='button';imageButton.setAttribute('aria-label','查看完整照片：'+(p.title||story.title));imageButton.onclick=()=>showImage(p);imageButton.append(img);figure.append(imageButton);grid.append(figure)});page.append(grid,make('footer','topic-end','PAYPHONE PHOTOGRAPH  /  '+story.title));overlay.append(close,page);overlay.onclick=e=>{if(e.target===overlay)overlay.remove()};document.body.append(overlay);close.focus();}
  function render(){const old=document.querySelector('#field-stories');if(old)old.remove();const works=document.querySelector('#works');if(!works||!stories.length)return;const section=make('section','topics-section');section.id='field-stories';const wrap=make('div','topics-wrap');const heading=make('div','topics-heading');const label=make('div');label.append(make('p','topic-kicker','FIELD STORIES / PHOTO ESSAYS'),make('h2','','专题合集'));heading.append(label,make('p','topics-heading-note','以影像串联山野中的每一段故事'));wrap.append(heading);const cards=make('div','topics-cards');const map=new Map(photos.map(p=>[p.id,p]));(expanded?stories:stories.slice(0,3)).forEach(story=>{const members=story.photoIds.map(id=>map.get(id)).filter(Boolean),cover=map.get(story.coverId)||members[0];const b=make('button','topic-card');b.type='button';if(cover){let image=make('img');image.src=cover.imageUrl;image.alt='';image.loading='lazy';b.append(image)}const info=make('div','topic-card-info');info.append(make('p','topic-kicker','PHOTO ESSAY  /  '+members.length+' 张照片'),make('h3','',story.title));if(story.description)info.append(make('p','topic-card-desc',story.description));info.append(make('span','topic-open','查看专题'));b.append(info);b.onclick=()=>showStory(story);cards.append(b)});wrap.append(cards);if(stories.length>3){const more=make('button','topics-more',expanded?'收起专题':'查看更多专题（'+(stories.length-3)+'）');more.type='button';more.setAttribute('aria-expanded',String(expanded));more.onclick=()=>{expanded=!expanded;render();document.querySelector('.topics-more')?.focus()};wrap.append(more)}section.append(wrap);works.insertAdjacentElement('afterend',section)}
  Promise.all([fetch(base+'stories.json?view='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]),fetch(base+'portfolio.json?view='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[])]).then(([s,p])=>{stories=s;photos=p;render();new MutationObserver(()=>{if(!document.querySelector("#field-stories"))render()}).observe(document.body,{childList:true,subtree:true})}).catch(console.error);
 })();
