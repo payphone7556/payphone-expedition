@@ -7,7 +7,12 @@
   function layout() {
     frame = 0;
     if (!grid || !grid.isConnected) return;
-    grid.classList.add('gallery-packed');
+    if (grid.classList.contains('featured-preview')) {
+      grid.classList.remove('gallery-packed');
+      children.forEach(card => { if (card.style.gridRowEnd) card.style.gridRowEnd = ''; });
+      return;
+    }
+    if (!grid.classList.contains('gallery-packed')) grid.classList.add('gallery-packed');
     const style = getComputedStyle(grid);
     const row = parseFloat(style.gridAutoRows), gap = parseFloat(style.rowGap);
     if (!row || !Number.isFinite(gap)) return;
@@ -20,7 +25,7 @@
     });
   }
   const sizeObserver = new ResizeObserver(schedule);
-  const gridObserver = new MutationObserver(syncChildren);
+  const gridObserver = new MutationObserver(() => { syncChildren(); schedule(); });
   function syncChildren() {
     if (!grid) return;
     const next = [...grid.children].filter(el => el.classList.contains('work-card'));
@@ -37,7 +42,7 @@
     children = [];
     grid = document.querySelector('.work-grid');
     if (grid) {
-      gridObserver.observe(grid, {childList: true});
+      gridObserver.observe(grid, {childList: true, attributes: true, attributeFilter: ['class']});
       syncChildren();
     }
   }
