@@ -52,3 +52,6 @@
 .field-rule .field-sign.opening-mark{width:auto;white-space:nowrap;text-transform:uppercase;letter-spacing:.08em;font-size:clamp(9px,1vw,12px)}
 .trail .field-frame .center-mark{filter:brightness(0) invert(1)}
 .trail .field-rule .opening-mark{filter:brightness(0) invert(1)}
+
+.night .field-frame .center-mark{top:22%}
+.trail .field-frame .center-mark{top:20%}
