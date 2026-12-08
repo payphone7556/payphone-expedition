@@ -839,5 +839,35 @@
     "description": "攀登者：刘洋\n难度：WI4+",
     "kind": "photo",
     "imageUrl": "/payphone-expedition/uploads/be679aa8-7a75-424e-8273-e565d1ac3839.webp"
+  },
+  {
+    "id": "ef8bd1d1-84c4-40a9-8546-992c6b58f8d1",
+    "kind": "photo",
+    "title": "石条山传统攀01",
+    "category": "攀岩",
+    "location": "石条山•内蒙古",
+    "date": "2026.8",
+    "description": "",
+    "imageUrl": "/payphone-expedition/uploads/ef8bd1d1-84c4-40a9-8546-992c6b58f8d1.webp"
+  },
+  {
+    "id": "96865b7b-13bc-465e-b345-a8dff9fa3375",
+    "kind": "photo",
+    "title": "石条山传统攀02",
+    "category": "攀岩",
+    "location": "石条山•内蒙古",
+    "date": "2026.8",
+    "description": "",
+    "imageUrl": "/payphone-expedition/uploads/96865b7b-13bc-465e-b345-a8dff9fa3375.webp"
+  },
+  {
+    "id": "c526d0b7-2c48-4586-9832-a276cec0f28d",
+    "kind": "photo",
+    "title": "石条山传统攀03",
+    "category": "攀岩",
+    "location": "石条山•内蒙古",
+    "date": "2026.8",
+    "description": "",
+    "imageUrl": "/payphone-expedition/uploads/c526d0b7-2c48-4586-9832-a276cec0f28d.webp"
   }
 ]
