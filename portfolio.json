@@ -11,17 +11,6 @@
     "starred": true
   },
   {
-    "id": "restored-20",
-    "kind": "photo",
-    "title": "攀登龙壁",
-    "category": "攀冰",
-    "location": "双桥沟•四川",
-    "date": "2023.2",
-    "description": "四姑娘山双桥沟龙壁WI6\n攀登者：宋宋宋",
-    "imageUrl": "/payphone-expedition/images/20.jpg",
-    "starred": true
-  },
-  {
     "id": "ef8bd1d1-84c4-40a9-8546-992c6b58f8d1",
     "kind": "photo",
     "title": "石条山传统攀06",
@@ -64,6 +53,72 @@
     "description": "",
     "imageUrl": "/payphone-expedition/images/40.jpg",
     "starred": true
+  },
+  {
+    "id": "restored-23",
+    "kind": "photo",
+    "title": "攀登龙壁2",
+    "category": "攀冰",
+    "location": "双桥沟•四姑娘山",
+    "date": "2023.2",
+    "description": "四姑娘山双桥沟龙壁WI6\n攀登者：宋宋宋",
+    "imageUrl": "/payphone-expedition/images/23.jpg",
+    "starred": true
+  },
+  {
+    "id": "brand-dengxian-dongshan-02",
+    "kind": "photo",
+    "title": "等线 · 福建东山02",
+    "category": "品牌拍摄",
+    "location": "福建东山",
+    "date": "",
+    "description": "",
+    "imageUrl": "/payphone-expedition/uploads/optimized/brand-dengxian-dongshan-02.jpg",
+    "starred": true
+  },
+  {
+    "id": "a5134a87-1dca-4bba-9d51-49162149b26f",
+    "title": "攀登房新喜01",
+    "category": "攀冰",
+    "location": "双桥沟•四川",
+    "date": "2025.1",
+    "description": "攀登者：刘洋\n难度：WI4+",
+    "kind": "photo",
+    "imageUrl": "/payphone-expedition/uploads/a5134a87-1dca-4bba-9d51-49162149b26f.jpg",
+    "starred": true
+  },
+  {
+    "id": "a3651407-3cd8-4dc4-abf9-812874e4f0a7",
+    "title": "紫金山彗星",
+    "category": "风光",
+    "location": "狮子口•郴州",
+    "date": "2026-12-08",
+    "description": "",
+    "kind": "photo",
+    "imageUrl": "/payphone-expedition/uploads/a3651407-3cd8-4dc4-abf9-812874e4f0a7.webp",
+    "starred": true
+  },
+  {
+    "id": "brand-pelliot-anyemaqin-04",
+    "kind": "photo",
+    "title": "伯希和 · 阿尼玛卿04",
+    "category": "品牌拍摄",
+    "location": "阿尼玛卿",
+    "date": "",
+    "description": "",
+    "imageUrl": "/payphone-expedition/uploads/optimized/brand-pelliot-anyemaqin-04.jpg",
+    "starred": true
+  },
+  {
+    "id": "restored-20",
+    "kind": "photo",
+    "title": "攀登龙壁",
+    "category": "攀冰",
+    "location": "双桥沟•四川",
+    "date": "2023.2",
+    "description": "四姑娘山双桥沟龙壁WI6\n攀登者：宋宋宋",
+    "imageUrl": "/payphone-expedition/images/20.jpg",
+    "starred": false
   },
   {
     "id": "w1",
@@ -196,16 +251,6 @@
     "imageUrl": "/payphone-expedition/images/22.jpg"
   },
   {
-    "id": "restored-23",
-    "kind": "photo",
-    "title": "攀登龙壁2",
-    "category": "攀冰",
-    "location": "双桥沟•四姑娘山",
-    "date": "2023.2",
-    "description": "四姑娘山双桥沟龙壁WI6\n攀登者：宋宋宋",
-    "imageUrl": "/payphone-expedition/images/23.jpg"
-  },
-  {
     "id": "restored-36",
     "kind": "photo",
     "title": "热伤风",
@@ -299,7 +344,7 @@
     "id": "restored-47",
     "kind": "photo",
     "title": "摄影作品 47",
-    "category": "登山",
+    "category": "攀岩",
     "location": "",
     "date": "",
     "description": "",
@@ -334,16 +379,6 @@
     "date": "",
     "description": "",
     "imageUrl": "/payphone-expedition/uploads/optimized/brand-pelliot-anyemaqin-03.jpg"
-  },
-  {
-    "id": "brand-pelliot-anyemaqin-04",
-    "kind": "photo",
-    "title": "伯希和 · 阿尼玛卿04",
-    "category": "品牌拍摄",
-    "location": "阿尼玛卿",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/uploads/optimized/brand-pelliot-anyemaqin-04.jpg"
   },
   {
     "id": "brand-pelliot-anyemaqin-05",
@@ -646,16 +681,6 @@
     "imageUrl": "/payphone-expedition/uploads/optimized/brand-dengxian-dongshan-01.jpg"
   },
   {
-    "id": "brand-dengxian-dongshan-02",
-    "kind": "photo",
-    "title": "等线 · 福建东山02",
-    "category": "品牌拍摄",
-    "location": "福建东山",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/uploads/optimized/brand-dengxian-dongshan-02.jpg"
-  },
-  {
     "id": "brand-dengxian-dongshan-03",
     "kind": "photo",
     "title": "等线 · 福建东山03",
@@ -784,16 +809,6 @@
     "date": "",
     "description": "",
     "imageUrl": "/payphone-expedition/uploads/optimized/brand-dengxian-dongshan-15.jpg"
-  },
-  {
-    "id": "a5134a87-1dca-4bba-9d51-49162149b26f",
-    "title": "攀登房新喜01",
-    "category": "攀冰",
-    "location": "双桥沟•四川",
-    "date": "2025.1",
-    "description": "攀登者：刘洋\n难度：WI4+",
-    "kind": "photo",
-    "imageUrl": "/payphone-expedition/uploads/a5134a87-1dca-4bba-9d51-49162149b26f.jpg"
   },
   {
     "id": "b8fb1237-22bc-4188-80e0-6257e8b7f475",
@@ -1074,16 +1089,6 @@
     "description": "",
     "kind": "photo",
     "imageUrl": "/payphone-expedition/uploads/0f678b7d-34d0-44b1-af27-40e641be7868.webp"
-  },
-  {
-    "id": "a3651407-3cd8-4dc4-abf9-812874e4f0a7",
-    "title": "紫金山彗星",
-    "category": "风光",
-    "location": "狮子口•郴州",
-    "date": "2026-12-08",
-    "description": "",
-    "kind": "photo",
-    "imageUrl": "/payphone-expedition/uploads/a3651407-3cd8-4dc4-abf9-812874e4f0a7.webp"
   },
   {
     "id": "8649a1f1-580d-4735-ab6a-0a8c52e39e93",
