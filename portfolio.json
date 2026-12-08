@@ -11,6 +11,61 @@
     "starred": true
   },
   {
+    "id": "restored-20",
+    "kind": "photo",
+    "title": "攀登龙壁",
+    "category": "攀冰",
+    "location": "双桥沟•四川",
+    "date": "2023.2",
+    "description": "四姑娘山双桥沟龙壁WI6\n攀登者：宋宋宋",
+    "imageUrl": "/payphone-expedition/images/20.jpg",
+    "starred": true
+  },
+  {
+    "id": "ef8bd1d1-84c4-40a9-8546-992c6b58f8d1",
+    "kind": "photo",
+    "title": "石条山传统攀06",
+    "category": "攀岩",
+    "location": "石条山•内蒙古",
+    "date": "2026.8",
+    "description": "",
+    "imageUrl": "/payphone-expedition/uploads/ef8bd1d1-84c4-40a9-8546-992c6b58f8d1.webp",
+    "starred": true
+  },
+  {
+    "id": "5ffb6c5a-0d8c-4998-8cc8-43f7ef6b31e5",
+    "title": "白海子",
+    "category": "登山",
+    "location": "康定•四川",
+    "date": "2025.7",
+    "description": "",
+    "kind": "photo",
+    "imageUrl": "/payphone-expedition/uploads/5ffb6c5a-0d8c-4998-8cc8-43f7ef6b31e5.webp",
+    "starred": true
+  },
+  {
+    "id": "b0391612-b450-4ae5-8a36-db107a5e658b",
+    "title": "大洞摄影师",
+    "category": "攀岩",
+    "location": "白河•北京",
+    "date": "2026.11",
+    "description": "",
+    "kind": "photo",
+    "imageUrl": "/payphone-expedition/uploads/b0391612-b450-4ae5-8a36-db107a5e658b.webp",
+    "starred": true
+  },
+  {
+    "id": "restored-40",
+    "kind": "photo",
+    "title": "石条山传统攀01",
+    "category": "攀岩",
+    "location": "",
+    "date": "",
+    "description": "",
+    "imageUrl": "/payphone-expedition/images/40.jpg",
+    "starred": true
+  },
+  {
     "id": "w1",
     "kind": "photo",
     "title": "巴朗山月出",
@@ -121,16 +176,6 @@
     "imageUrl": "/payphone-expedition/images/18.jpg"
   },
   {
-    "id": "restored-20",
-    "kind": "photo",
-    "title": "攀登龙壁",
-    "category": "攀冰",
-    "location": "双桥沟•四川",
-    "date": "2023.2",
-    "description": "四姑娘山双桥沟龙壁WI6\n攀登者：宋宋宋",
-    "imageUrl": "/payphone-expedition/images/20.jpg"
-  },
-  {
     "id": "restored-21",
     "kind": "photo",
     "title": "龙壁之上",
@@ -189,16 +234,6 @@
     "date": "2026.7",
     "description": "白河老岩场线路“11抠”难度5.11c\n攀登者：青禾",
     "imageUrl": "/payphone-expedition/images/38.jpg"
-  },
-  {
-    "id": "restored-40",
-    "kind": "photo",
-    "title": "石条山传统攀01",
-    "category": "攀岩",
-    "location": "",
-    "date": "",
-    "description": "",
-    "imageUrl": "/payphone-expedition/images/40.jpg"
   },
   {
     "id": "restored-41",
@@ -791,16 +826,6 @@
     "imageUrl": "/payphone-expedition/uploads/be679aa8-7a75-424e-8273-e565d1ac3839.webp"
   },
   {
-    "id": "ef8bd1d1-84c4-40a9-8546-992c6b58f8d1",
-    "kind": "photo",
-    "title": "石条山传统攀06",
-    "category": "攀岩",
-    "location": "石条山•内蒙古",
-    "date": "2026.8",
-    "description": "",
-    "imageUrl": "/payphone-expedition/uploads/ef8bd1d1-84c4-40a9-8546-992c6b58f8d1.webp"
-  },
-  {
     "id": "96865b7b-13bc-465e-b345-a8dff9fa3375",
     "kind": "photo",
     "title": "石条山传统攀07",
@@ -931,16 +956,6 @@
     "imageUrl": "/payphone-expedition/uploads/4e2c7503-39b8-4a71-9419-1470e21af11e.webp"
   },
   {
-    "id": "5ffb6c5a-0d8c-4998-8cc8-43f7ef6b31e5",
-    "title": "白海子",
-    "category": "登山",
-    "location": "康定•四川",
-    "date": "2025.7",
-    "description": "",
-    "kind": "photo",
-    "imageUrl": "/payphone-expedition/uploads/5ffb6c5a-0d8c-4998-8cc8-43f7ef6b31e5.webp"
-  },
-  {
     "id": "1be6c514-c95e-4004-aafb-0366548a7f2a",
     "title": "大洞摄影师",
     "category": "攀岩",
@@ -949,16 +964,6 @@
     "description": "",
     "kind": "photo",
     "imageUrl": "/payphone-expedition/uploads/1be6c514-c95e-4004-aafb-0366548a7f2a.webp"
-  },
-  {
-    "id": "b0391612-b450-4ae5-8a36-db107a5e658b",
-    "title": "大洞摄影师",
-    "category": "攀岩",
-    "location": "白河•北京",
-    "date": "2026.11",
-    "description": "",
-    "kind": "photo",
-    "imageUrl": "/payphone-expedition/uploads/b0391612-b450-4ae5-8a36-db107a5e658b.webp"
   },
   {
     "id": "bc071f80-c256-4750-886d-e18801129572",
@@ -1013,9 +1018,9 @@
   {
     "id": "6198be8f-5a69-414c-a65b-347a32f511e7",
     "title": "京城夜攀",
-    "category": "风光",
+    "category": "攀岩",
     "location": "后花园•北京",
-    "date": "2026-12-08",
+    "date": "2025.9",
     "description": "攀登者：张悦童",
     "kind": "photo",
     "imageUrl": "/payphone-expedition/uploads/6198be8f-5a69-414c-a65b-347a32f511e7.webp"
