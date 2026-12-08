@@ -1,17 +1,33 @@
 (() => {
   if (!('ResizeObserver' in window)) return;
   let grid = null, children = [], frame = 0;
+  const ranks = new Map();
   const schedule = () => {
     if (!frame) frame = requestAnimationFrame(layout);
   };
   function layout() {
     frame = 0;
     if (!grid || !grid.isConnected) return;
-    if (grid.classList.contains('featured-preview')) {
+    const filter = document.querySelector('.filter-row .active');
+    const toggle = document.querySelector('.top-control .collection-toggle');
+    const preview = filter?.textContent.trim() === '全部' && toggle?.getAttribute('aria-expanded') === 'false';
+    if (grid.classList.contains('featured-preview') !== preview) grid.classList.toggle('featured-preview', preview);
+    if (preview) {
       grid.classList.remove('gallery-packed');
-      children.forEach(card => { if (card.style.gridRowEnd) card.style.gridRowEnd = ''; });
+      const ordered = children.map(card => {
+        const src = card.querySelector('img')?.getAttribute('src') || '';
+        if (!ranks.has(src)) ranks.set(src, Math.random());
+        return {card, rank:ranks.get(src)};
+      }).sort((a,b) => a.rank-b.rank);
+      ordered.forEach(({card}, i) => {
+        card.style.gridRowEnd = '';
+        card.style.display = i < 3 ? '' : 'none';
+        card.style.order = i;
+        card.classList.toggle('featured-lead', i === 0);
+      });
       return;
     }
+    children.forEach(card => { card.style.display = ''; card.style.order = ''; card.classList.remove('featured-lead'); });
     if (!grid.classList.contains('gallery-packed')) grid.classList.add('gallery-packed');
     const style = getComputedStyle(grid);
     const row = parseFloat(style.gridAutoRows), gap = parseFloat(style.rowGap);
