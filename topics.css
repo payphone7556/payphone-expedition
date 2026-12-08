@@ -25,7 +25,24 @@
 .field-frame>img{width:100%;height:auto;display:block;object-fit:contain;border-radius:0}
 .field-rule{position:absolute;inset-inline:3.2%;display:flex;align-items:center;gap:2%;pointer-events:none;color:#374347}.field-rule.opening{top:4.6%;padding-right:3.2rem}.field-rule.closing{bottom:4.2%}.night .field-rule,.trail .field-rule.opening{color:#d4d6d5}
 .field-rule i{flex:1;border-top:1px solid currentColor;opacity:.57}.field-rule h2,.field-rule span{font:inherit;letter-spacing:.1em;margin:0;color:inherit;text-transform:uppercase}
-.field-rule h2{font-size:clamp(11px,1.5vw,18px)}.field-logo{display:block;object-fit:contain;height:auto}.field-logo.major{width:clamp(65px,12%,133px)}.field-logo.minor{width:clamp(40px,6%,68px)}.field-logo.endmark{width:clamp(47px,8%,88px)}.trail .field-logo,.coast .field-logo.endmark{background:rgba(244,245,242,.84);padding:3px 6px}
+.field-rule h2{font-size:clamp(11px,1.5vw,18px)}.field-logo{display:block;object-fit:contain;height:auto}.field-logo.major{width:clamp(65px,12%,133px)}.field-logo.minor{width:clamp(40px,6%,68px)}.field-logo.endmark{width:clamp(47px,8%,88px)}
 .field-imprint,.field-note{display:flex;align-items:center;justify-content:space-between;margin:1.5% 2.6%;gap:2.2%}.field-imprint{border-block:1px solid var(--fine);padding:.8em 0;text-transform:uppercase;letter-spacing:.1em;font-size:clamp(8px,1vw,11px)}
 .field-note{border-top:1px solid var(--fine);padding-top:1em}.field-note>span{letter-spacing:.09em}.field-note p{max-width:43ch;margin:0}.field-description{margin:1.4em 3%;white-space:pre-wrap}
 @media(max-width:600px){.field-imprint span:nth-child(even){display:none}.field-note p{max-width:49%}.field-rule.opening{top:6%}.field-rule h2{letter-spacing:.06em}}
+
+.field-edition .field-logo{background:transparent;padding:0;border:0;box-shadow:none}
+.field-frame{position:relative}
+.field-frame .center-mark,.field-frame .accent-mark{position:absolute;pointer-events:none;height:auto;object-fit:contain}
+.field-frame .center-mark{top:50%;left:50%;transform:translate(-50%,-50%);width:32%;max-width:310px}
+.field-frame .accent-mark{bottom:6%;left:5%;width:9%;min-width:38px;max-width:72px}
+.alpine .field-frame .accent-mark{top:15%;bottom:auto}
+.coast .field-frame .accent-mark{left:auto;right:6%;top:18%;bottom:auto}
+.trail .field-frame .accent-mark{bottom:auto;top:17%}
+.field-frame .field-sign{width:auto;white-space:nowrap;color:#d5d6d2;font:400 clamp(9px,1.1vw,13px)/1.2 Arial,sans-serif;letter-spacing:.10em;text-transform:uppercase}
+.field-frame .field-sign.center-mark{width:max-content;max-width:none;font-size:clamp(18px,3.2vw,40px);letter-spacing:.045em}
+
+.field-frame .accent-mark{min-width:0;width:18%;max-width:110px}
+.trail .field-frame .accent-mark{top:23%;left:auto;right:6%}
+.alpine .field-frame .accent-mark{top:48%;left:auto;right:5%}
+.coast .field-frame .accent-mark{top:42%;left:5%;right:auto}
+.night .field-frame .field-sign.accent-mark{left:4%;bottom:19%;width:auto;max-width:none;white-space:normal;max-inline-size:8em;text-align:left}

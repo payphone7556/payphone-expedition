@@ -32,11 +32,18 @@
    const wordmark = place => {
      if (!style.brand) return make('span', 'field-sign '+place, 'Payphone Expedition');
      const img = make('img', 'field-logo '+place);
-     img.src = base+'field-assets/'+style.brand+'.png';
+     img.src = base+'field-assets/'+style.brand+(style.brand === 'pelliot' ? '-trim' : '')+'.png';
      img.alt = style.brand === 'pelliot' ? 'PELLIOT' : 'OC TERRA';
      return img;
    };
    const title = story.title === style.originalTitle ? style.title : story.title;
+   const endGroup = rows[rows.length - 1] || [];
+   const closingId = endGroup[endGroup.length - 1];
+   const middleLandscape = rows.slice(1,-1).flat().find(id => ratios[id] > 1.3);
+   const mainMarkId = ratios[closingId] >= 1.2 ? closingId : middleLandscape || closingId;
+   // Place the secondary mark in negative space opposite the portrait.
+   const accentFrame = {night: 4, alpine: 9, trail: 11, coast: 5}[style.theme];
+   const accentId = style.ids[accentFrame - 1];
    rows.forEach((group, index) => {
      const strip = make('div','field-strip');
      const mid = Math.floor(rows.length / 2);
@@ -70,13 +77,15 @@
        };
        img.src = photo.imageUrl;
        button.append(img);
+       if (id === mainMarkId) button.append(wordmark('center-mark'));
+       else if (id === accentId) button.append(wordmark('accent-mark'));
        strip.append(button);
      });
      if (index === 0 || index === rows.length-1) {
        const top = index === 0;
        const rule = make('div','field-rule '+(top?'opening':'closing'));
-       if(top) rule.append(wordmark('major'),make('i'),make('h2','',title));
-       else rule.append(make('span','',style.sub),make('i'),wordmark('endmark'));
+       if(top) rule.append(make('i'),make('h2','',title));
+       else rule.append(make('span','',style.sub),make('i'));
        strip.append(rule);
      }
      page.append(strip);
