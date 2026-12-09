@@ -12,15 +12,18 @@
     close.textContent = '关闭';
     const article = document.createElement('article');
     article.className = 'original-report-content';
-    for (const [name, alt] of [
-      ['jiuhaizi-report-start.jpg', '九海子卫峰攀登报告与路线信息'],
-      ['jiuhaizi-report-body.jpg', '九海子卫峰攀登过程和照片']
+    for (const [part, alt] of [
+      ['start', '九海子卫峰攀登报告、路线与难度信息'],
+      ['body', '九海子卫峰攀登过程和照片']
     ]) {
+      const frame = document.createElement('div');
+      frame.className = 'report-original-frame report-original-' + part;
       const image = document.createElement('img');
-      image.src = '/payphone-expedition/payphone/' + name;
+      image.src = '/payphone-expedition/payphone/jiuhaizi-report-original.jpg';
       image.alt = alt;
       image.decoding = 'async';
-      article.append(image);
+      frame.append(image);
+      article.append(frame);
     }
     const credit = document.createElement('p');
     credit.className = 'original-report-credit';
