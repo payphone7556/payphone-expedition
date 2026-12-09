@@ -74,3 +74,7 @@
  .topics-cards .topic-open{margin-top:5px}
  .topics-cards .topic-card-desc{font-size:10px}
 }
+
+/* Portrait-oriented covers keep the complete photograph visible. */
+.topics-cards .topic-card{aspect-ratio:3 / 4}
+.topics-cards .topic-card > img{object-fit:contain;background:#111820}
