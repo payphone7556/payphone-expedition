@@ -19,7 +19,7 @@
       const frame = document.createElement('div');
       frame.className = 'report-original-frame report-original-' + part;
       const image = document.createElement('img');
-      image.src = '/payphone-expedition/payphone/jiuhaizi-report-original.jpg';
+      image.src = '/payphone-expedition/payphone/' + (part === 'start' ? 'jiuhaizi-report-start-clear.png' : 'jiuhaizi-report-original.jpg');
       image.alt = alt;
       image.decoding = 'async';
       frame.append(image);
