@@ -143,8 +143,102 @@
    document.body.append(overlay);
    close.focus();
  }
+  const infraredPlates = [{"name":"plate-01","width":1440,"photos":[{"y":284,"width":1316,"x":62,"height":740,"number":30}],"height":1334},{"name":"plate-02","width":1440,"photos":[{"y":23,"width":650,"x":62,"height":419,"number":22},{"y":241,"width":644,"x":734,"height":362,"number":21},{"y":751,"width":644,"x":90,"height":369,"number":27},{"y":751,"width":603,"x":748,"height":369,"number":7},{"y":1132,"width":296,"x":90,"height":177,"number":13},{"y":1132,"width":300,"x":398,"height":177,"number":12},{"y":1132,"width":314,"x":710,"height":177,"number":16},{"y":1132,"width":315,"x":1036,"height":177,"number":29}],"height":1373},{"name":"plate-03","width":1440,"photos":[{"y":45,"width":840,"x":62,"height":472,"number":9},{"y":45,"width":460,"x":917,"height":257,"number":11},{"y":315,"width":460,"x":917,"height":264,"number":31},{"y":594,"width":411,"x":62,"height":251,"number":5},{"y":594,"width":432,"x":486,"height":251,"number":10},{"y":594,"width":447,"x":931,"height":251,"number":32},{"y":858,"width":322,"x":62,"height":169,"number":20},{"y":858,"width":330,"x":397,"height":169,"number":8},{"y":858,"width":325,"x":740,"height":169,"number":23},{"y":858,"width":300,"x":1078,"height":169,"number":28}],"height":1096},{"name":"plate-04","width":1440,"photos":[{"y":31,"width":791,"x":62,"height":454,"number":24},{"y":538,"width":1440,"x":0,"height":810,"number":25},{"y":1360,"width":413,"x":62,"height":310,"number":1},{"y":1360,"width":412,"x":487,"height":309,"number":2},{"y":1360,"width":467,"x":911,"height":310,"number":4}],"height":1694},{"name":"plate-05","width":1440,"photos":[{"y":24,"width":1316,"x":62,"height":736,"number":17},{"y":772,"width":476,"x":62,"height":263,"number":18},{"y":772,"width":350,"x":550,"height":262,"number":3},{"y":772,"width":466,"x":912,"height":263,"number":19}],"height":1059},{"name":"plate-06","width":1440,"photos":[{"y":24,"width":910,"x":62,"height":480,"number":14},{"y":81,"width":381,"x":997,"height":214,"number":15},{"y":307,"width":381,"x":997,"height":210,"number":6},{"y":530,"width":553,"x":825,"height":311,"number":26}],"height":943}];
+  const infraredDescriptions = [
+    '红外相机取景框与调查导语',
+    '布设红外相机、雪豹粪便、雪豹线描与调查队进山',
+    '山谷、观测样地与沿途发现的花草菌类',
+    '兰花线描、云雾中的雪山与高山湖泊',
+    '雪峰、湖面倒影和湖畔的调查队员',
+    '山谷夜空、头灯与木屋休整'
+  ];
+  const infraredNotes = {
+    0: 'On Mount Siguniang, the team looks for signs of snow leopards. Camera traps extend the survey beyond the hours the team can spend in the field.',
+    3: 'Flowers and fungi form a quieter record of the journey, alongside the search for snow leopard signs.'
+  };
+
+  function showInfraredStory(story) {
+    const photoDirectory = base + 'uploads/siguniang-wildlife-2025/';
+    const editionsDirectory = photoDirectory + 'infrared-notes/';
+    const members = new Set(story.photoIds);
+    const byId = new Map(photos.filter(photo => members.has(photo.id)).map(photo => [photo.id, photo]));
+    const photoFor = number => byId.get(story.id + '-' + String(number).padStart(2, '0'));
+    const platePhotos = infraredPlates.flatMap(plate => plate.photos);
+
+    // A changed set of photos falls back to the existing editable collection layout.
+    if (members.size !== platePhotos.length || platePhotos.some(region => {
+      const number = String(region.number).padStart(2, '0');
+      return photoFor(region.number)?.imageUrl !== photoDirectory + 'field-' + number + '.webp';
+    })) return showWildlifeStory(story);
+
+    const origin = document.activeElement;
+    const overlay = make('div', 'topic-overlay wildlife-overlay wildlife-infrared');
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('aria-labelledby', 'wildlife-infrared-title');
+    const close = make('button', 'topic-close wildlife-close', '关闭专题');
+    close.type = 'button';
+    close.onclick = () => {
+      overlay.remove();
+      if (origin instanceof HTMLElement) origin.focus();
+    };
+    overlay.onclick = event => { if (event.target === overlay) close.click(); };
+    overlay.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        event.stopPropagation();
+        close.click();
+      }
+    });
+    const page = make('article', 'wildlife-plates');
+    const title = make('h1', 'wildlife-plate-transcript', story.title);
+    title.id = 'wildlife-infrared-title';
+    page.append(title);
+    infraredPlates.forEach((plate, index) => {
+      const panel = make('section', 'wildlife-plate');
+      const art = make('img', 'wildlife-plate-art');
+      const stem = editionsDirectory + plate.name;
+      art.width = plate.width;
+      art.height = plate.height;
+      art.alt = infraredDescriptions[index];
+      art.loading = index === 0 ? 'eager' : 'lazy';
+      art.decoding = 'async';
+      if (index === 0) {
+        art.fetchPriority = 'high';
+        art.addEventListener('error', () => {
+          if (!overlay.isConnected) return;
+          close.click();
+          showWildlifeStory(story);
+        }, { once: true });
+      }
+      art.sizes = '(max-width: 1180px) 100vw, 1180px';
+      art.srcset = stem + '-900.webp 900w, ' + stem + '-1440.webp 1440w';
+      art.src = stem + '-1440.webp';
+      panel.append(art);
+      if (infraredNotes[index]) {
+        const note = make('p', 'wildlife-plate-transcript', infraredNotes[index]);
+        note.lang = 'en';
+        panel.append(note);
+      }
+      plate.photos.forEach(region => {
+        const photo = photoFor(region.number);
+        const button = make('button', 'wildlife-plate-photo');
+        button.type = 'button';
+        button.setAttribute('aria-label', '查看照片：' + photo.title);
+        button.style.left = region.x / plate.width * 100 + '%';
+        button.style.top = region.y / plate.height * 100 + '%';
+        button.style.width = region.width / plate.width * 100 + '%';
+        button.style.height = region.height / plate.height * 100 + '%';
+        button.onclick = () => showImage(photo);
+        panel.append(button);
+      });
+      page.append(panel);
+    });
+    overlay.append(close, page);
+    document.body.append(overlay);
+    close.focus();
+  }
  function showStory(story) {
-   if (story.id === 'siguniang-wildlife-2025') return showWildlifeStory(story);
+   if (story.id === 'siguniang-wildlife-2025') return showInfraredStory(story);
    const style = editions[story.id];
    if (!style) return showStandardStory(story);
    const byId = new Map(photos.map(photo => [photo.id, photo]));
