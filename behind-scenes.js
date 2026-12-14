@@ -36,12 +36,12 @@
     works.querySelectorAll('.behind-scenes-grid,.behind-scenes-expand').forEach(el=>el.remove());
     const grid=document.createElement('div');
     grid.className='behind-scenes-grid wrap';
-    (expanded ? items : items.slice(0,10)).forEach(photo=>{
+    (expanded ? items : items.slice(0,10)).forEach((photo, index)=>{
       const button=document.createElement('button'); button.type='button';
       button.className='behind-scenes-photo';
       button.setAttribute('aria-label','查看照片：'+photo.title);
       const img=document.createElement('img'); img.src=photo.imageUrl; img.alt=photo.title;
-      img.loading='lazy'; img.decoding='async'; button.append(img);
+      img.loading=index < 10 ? 'eager' : 'lazy'; img.decoding='async'; button.append(img);
       button.onclick=()=>showPhoto(photo); grid.append(button);
     });
     main.after(grid);
