@@ -1,6 +1,6 @@
 (()=>{
  const list=document.querySelector('#photo-list'),notice=document.querySelector('#edit-status'),load=document.querySelector('#load-photos'),save=document.querySelector('#save-photos');
- const cats=['风光','登山','徒步','攀岩','攀冰','越野跑','品牌拍摄'];let photos=[],videos=[],head=null,kind='photo',dirty=false;
+ const cats=['风光','登山','徒步','攀岩','攀冰','越野跑','品牌拍摄','拍摄花絮'];let photos=[],videos=[],head=null,kind='photo',dirty=false;
  const token=()=>document.querySelector('#token').value.trim();
  const tabEdit=document.querySelector('#tab-edit'),tabUpload=document.querySelector('#tab-upload');
  function showTab(edit){document.querySelector('#editor').hidden=!edit;document.querySelector('#upload-panel').hidden=edit;tabEdit.classList.toggle('active',edit);tabUpload.classList.toggle('active',!edit);tabEdit.setAttribute('aria-selected',String(edit));tabUpload.setAttribute('aria-selected',String(!edit))}
