@@ -1,0 +1,7 @@
+.zhuching-report{position:fixed;inset:0;z-index:10001;overflow-y:auto;overscroll-behavior:contain;background:#101419f5}
+body:has(.zhuching-report){overflow:hidden}
+.zhuching-article{width:min(100%,900px);margin:0 auto;background:#f0efed}
+.zhuching-article h1{font:500 clamp(20px,4vw,32px)/1.45 system-ui,sans-serif;color:#1b2224;padding:clamp(24px,5vw,50px) clamp(20px,5vw,50px);margin:0}
+.zhuching-article img{width:100%;height:auto;display:block}
+.zhuching-credit{padding:26px clamp(20px,5vw,50px) 38px;margin:0;font:14px/1.6 system-ui,sans-serif;color:#6a6b68}
+.zhuching-close{position:fixed;z-index:2;right:16px;top:16px;padding:9px 18px;border:1px solid #ffffff88;border-radius:30px;background:#151c1deb;color:white;cursor:pointer}
